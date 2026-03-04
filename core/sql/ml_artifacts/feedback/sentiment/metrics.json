@@ -1,0 +1,88 @@
+{
+  "traditional": {
+    "approach": "tfidf_logreg",
+    "test_accuracy": 0.989,
+    "test_macro_f1": 0.9881,
+    "per_class": {
+      "negative": {
+        "precision": 0.9843,
+        "recall": 1.0,
+        "f1-score": 0.9921,
+        "support": 125.0
+      },
+      "neutral": {
+        "precision": 0.9947,
+        "recall": 0.9867,
+        "f1-score": 0.9907,
+        "support": 377.0
+      },
+      "positive": {
+        "precision": 0.9779,
+        "recall": 0.9852,
+        "f1-score": 0.9815,
+        "support": 135.0
+      },
+      "macro avg": {
+        "precision": 0.9856,
+        "recall": 0.9906,
+        "f1-score": 0.9881,
+        "support": 637.0
+      },
+      "weighted avg": {
+        "precision": 0.9891,
+        "recall": 0.989,
+        "f1-score": 0.989,
+        "support": 637.0
+      }
+    },
+    "label_distribution": {
+      "neutral": 1882,
+      "positive": 674,
+      "negative": 627
+    }
+  },
+  "pretrained": {
+    "approach": "pretrained_zero_shot",
+    "model_name": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sample_n": 500,
+    "test_accuracy": 0.268,
+    "test_macro_f1": 0.2353,
+    "per_class": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.1798,
+        "f1-score": 0.3048,
+        "support": 89.0
+      },
+      "neutral": {
+        "precision": 0.125,
+        "recall": 0.0034,
+        "f1-score": 0.0066,
+        "support": 294.0
+      },
+      "positive": {
+        "precision": 0.2458,
+        "recall": 1.0,
+        "f1-score": 0.3946,
+        "support": 117.0
+      },
+      "macro avg": {
+        "precision": 0.4569,
+        "recall": 0.3944,
+        "f1-score": 0.2353,
+        "support": 500.0
+      },
+      "weighted avg": {
+        "precision": 0.309,
+        "recall": 0.268,
+        "f1-score": 0.1505,
+        "support": 500.0
+      }
+    },
+    "label_distribution": {
+      "neutral": 294,
+      "positive": 117,
+      "negative": 89
+    }
+  }
+}

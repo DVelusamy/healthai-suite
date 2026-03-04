@@ -1,0 +1,357 @@
+[
+  {
+    "text": "Model: nih_multilabel (artifact: core/sql/ml_artifacts/imaging/nih_multilabel/nih_multilabel/metrics.json)\n  per_class: 15 classes\n  mean_auc: 0.5298",
+    "source": "core/sql/ml_artifacts/imaging/nih_multilabel/nih_multilabel/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: sentiment (artifact: core/sql/ml_artifacts/feedback/sentiment/metrics.json)",
+    "source": "core/sql/ml_artifacts/feedback/sentiment/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: readmit_nn (artifact: core/sql/ml_artifacts/ehr/readmit_nn/metrics.json)\n  train_accuracy: 0.9343\n  val_accuracy: 0.8745\n  test_accuracy: 0.8821\n  test_f1: 0.0909\n  test_roc_auc: 0.6085",
+    "source": "core/sql/ml_artifacts/ehr/readmit_nn/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: readmit_cls (artifact: core/sql/ml_artifacts/ehr/readmit_cls/metrics.json)\n  train_accuracy: 0.8888\n  val_accuracy: 0.8841\n  test_accuracy: 0.8912\n  test_f1: 0.0326\n  test_roc_auc: 0.6581",
+    "source": "core/sql/ml_artifacts/ehr/readmit_cls/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: readmit_xgb (artifact: core/sql/ml_artifacts/ehr/readmit_xgb/metrics.json)\n  train_accuracy: 0.8908\n  val_accuracy: 0.8853\n  test_accuracy: 0.8919\n  test_f1: 0.0283\n  test_roc_auc: 0.6885",
+    "source": "core/sql/ml_artifacts/ehr/readmit_xgb/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: los_reg (artifact: core/sql/ml_artifacts/ehr/los_reg/metrics.json)\n  train_r2: 0.9216\n  val_r2: 0.4226\n  test_r2: 0.4454\n  test_mae: 1.6281\n  test_rmse: 2.2230",
+    "source": "core/sql/ml_artifacts/ehr/los_reg/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: lstm_vitals (artifact: core/sql/ml_artifacts/ehr/lstm_vitals/metrics.json)\n  test_rmse: 94.2923\n  test_mae: 52.7122\n  n_test_samples: 1009\n  per_vital: 8 vitals\n  hidden_size: 64\n  num_layers: 1\n  seq_len: 8\n  train_losses: list[30]\n  val_losses: list[30]",
+    "source": "core/sql/ml_artifacts/ehr/lstm_vitals/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "Model: mtsamples_cls (artifact: core/sql/ml_artifacts/text/mtsamples_cls/metrics.json)\n  val_accuracy: 0.2997\n  val_macro_f1: 0.0921\n  test_accuracy: 0.3164\n  test_macro_f1: 0.0965\n  per_class: 40 classes",
+    "source": "core/sql/ml_artifacts/text/mtsamples_cls/metrics.json",
+    "type": "model_metrics"
+  },
+  {
+    "text": "HCAHPS Patient Satisfaction Survey Summary: 3183 hospitals across 53 states. Average overall rating: 3.23/5. Highest-rated state average: WI. Rating columns include cleanliness, communication, responsiveness, quietness, recommendation, and overall star rating.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_summary"
+  },
+  {
+    "text": "HCAHPS data for state CA: 282 hospitals. Average overall rating: 2.82. Average cleanliness: 3.28. Average recommendation: 3.32.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state TX: 228 hospitals. Average overall rating: 3.30. Average cleanliness: 3.68. Average recommendation: 3.68.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state FL: 167 hospitals. Average overall rating: 2.71. Average cleanliness: 3.16. Average recommendation: 3.11.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state PA: 137 hospitals. Average overall rating: 3.35. Average cleanliness: 3.39. Average recommendation: 3.64.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state NY: 134 hospitals. Average overall rating: 2.68. Average cleanliness: 2.96. Average recommendation: 2.95.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state OH: 131 hospitals. Average overall rating: 3.40. Average cleanliness: 3.56. Average recommendation: 3.74.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state IL: 121 hospitals. Average overall rating: 3.05. Average cleanliness: 3.10. Average recommendation: 3.27.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state WI: 99 hospitals. Average overall rating: 3.96. Average cleanliness: 3.85. Average recommendation: 4.17.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state MI: 96 hospitals. Average overall rating: 3.09. Average cleanliness: 2.74. Average recommendation: 3.27.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state GA: 94 hospitals. Average overall rating: 3.16. Average cleanliness: 3.13. Average recommendation: 3.52.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state NC: 91 hospitals. Average overall rating: 3.37. Average cleanliness: 3.21. Average recommendation: 3.58.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state IN: 87 hospitals. Average overall rating: 3.40. Average cleanliness: 3.45. Average recommendation: 3.82.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state VA: 77 hospitals. Average overall rating: 3.43. Average cleanliness: 3.53. Average recommendation: 3.74.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state MO: 76 hospitals. Average overall rating: 3.31. Average cleanliness: 3.17. Average recommendation: 3.62.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "HCAHPS data for state TN: 74 hospitals. Average overall rating: 3.19. Average cleanliness: 3.12. Average recommendation: 3.34.",
+    "source": "hcahps_clean.csv",
+    "type": "hcahps_state"
+  },
+  {
+    "text": "MIMIC Demo Patient Demographics: 100 patients. Gender distribution: {'male': 57, 'female': 43}. Marital status distribution: {'M': 37, 'S': 29, 'W': 14, 'D': 10, 'UNK': 10}. Columns: id, gender, birthDate, maritalStatus, language.",
+    "source": "patients.csv",
+    "type": "patient_demographics"
+  },
+  {
+    "text": "Medical Transcription Samples: 4966 documents across 40 medical specialties. Top specialties:  Surgery (1088),  Consult - History and Phy. (516),  Cardiovascular / Pulmonary (371),  Orthopedic (355),  Radiology (273),  General Medicine (259),  Gastroenterology (224),  Neurology (223),  SOAP / Chart / Progress Notes (166),  Urology (156).",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_summary"
+  },
+  {
+    "text": "Medical specialty:  Surgery. Number of transcription samples: 1088. Example excerpt: PREOPERATIVE DIAGNOSIS:,  Obstructive adenotonsillar hypertrophy with chronic recurrent pharyngitis.,POSTOPERATIVE DIAGNOSIS: , Obstructive adenotonsillar hypertrophy with chronic recurrent pharyngiti...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Consult - History and Phy.. Number of transcription samples: 516. Example excerpt: REASON FOR CONSULT: , For evaluation of left-sided chest pain, 5 days post abdominal surgery.,PAST MEDICAL HISTORY:, None.,HISTORY OF PRESENT COMPLAINT: , This 87-year-old patient has been admitted in...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Cardiovascular / Pulmonary. Number of transcription samples: 371. Example excerpt: INDICATIONS FOR PROCEDURE:, The patient has presented with crushing-type substernal chest pain, even in the face of a normal nuclear medicine study. She is here for catheterization.,APPROACH:, Right c...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Orthopedic. Number of transcription samples: 355. Example excerpt: PREOPERATIVE DIAGNOSES:  ,1.  Large herniated nucleus pulposus, C5-C6 with myelopathy (722.21).,2.  Cervical spondylosis.,3.  Cervical stenosis, C5-C6 secondary to above (723.0).,POSTOPERATIVE DIAGNOS...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Radiology. Number of transcription samples: 273. Example excerpt: EXAM:  ,CT KUB.,REASON FOR EXAM: , Flank pain.,TECHNIQUE:,  Noncontrast CT abdomen and pelvis per renal stone protocol.,Correlation is made with the prior examination dated 01/16/09.,FINDINGS: , There...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  General Medicine. Number of transcription samples: 259. Example excerpt: Chief Complaint:, Chronic abdominal pain.,History of Present Illness:, 23-year-old Hispanic male who presented for evaluation of chronic abdominal pain. Patient described the pain as dull, achy, const...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Gastroenterology. Number of transcription samples: 224. Example excerpt: EXAM:,  Ultrasound-guided paracentesis,HISTORY: , Ascites.,TECHNIQUE AND FINDINGS:  ,Informed consent was obtained from the patient after the risks and benefits of the procedure were thoroughly explai...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Neurology. Number of transcription samples: 223. Example excerpt: HISTORY:, This is a digital EEG performed on a 75-year-old male with seizures.,BACKGROUND ACTIVITY:, The background activity consists of a 8 Hz to 9 Hz rhythm arising in the posterior head region. Thi...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  SOAP / Chart / Progress Notes. Number of transcription samples: 166. Example excerpt: SUBJECTIVE:,  This is a 38-year-old female who comes for dietary consultation for gestational diabetes.  Patient reports that she is scared to eat because of its impact on her blood sugars.  She is ac...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Urology. Number of transcription samples: 156. Example excerpt: PREOPERATIVE DIAGNOSIS: , Left hydrocele.,OPERATION: , Left hydrocelectomy.,POSTOPERATIVE DIAGNOSIS: , Left hydrocele.,ANESTHESIA: , General,INDICATIONS AND STUDIES: , This is a 67-year-old male with ...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Obstetrics / Gynecology. Number of transcription samples: 155. Example excerpt: GENERAL EVALUATION:,Fetal Cardiac Activity: Normal at 150BPM.  Fetal Lie: Longitudinal.  Fetal Presentation: Cephalic.  Placenta: Anterior Grade I.  Uterus: Normal.  Cervix: Closed.  Adnexa: Not seen....",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Discharge Summary. Number of transcription samples: 108. Example excerpt: HISTORY: , The patient is a 67-year-old female, was referred to Medical Center's Outpatient Rehabilitation Department for skilled speech therapy to improve her functional communication skills and swal...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  ENT - Otolaryngology. Number of transcription samples: 96. Example excerpt: TITLE OF OPERATION:,  Total laryngectomy, right level 2, 3, 4 neck dissection, tracheoesophageal puncture, cricopharyngeal myotomy, right thyroid lobectomy.,INDICATION FOR SURGERY: , A 58-year-old gen...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Neurosurgery. Number of transcription samples: 94. Example excerpt: PREOPERATIVE DIAGNOSIS: , Herniated nucleus pulposus C5-C6.,POSTOPERATIVE DIAGNOSIS: , Herniated nucleus pulposus C5-C6.,PROCEDURE:,  Anterior cervical discectomy fusion C5-C6 followed by instrumentat...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Hematology - Oncology. Number of transcription samples: 90. Example excerpt: PREOPERATIVE DIAGNOSES,1.  Basal cell carcinoma, right cheek.,2.  Basal cell carcinoma, left cheek.,3.  Bilateral ruptured silicone gel implants.,4.  Bilateral Baker grade IV capsular contracture.,5. ...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Ophthalmology. Number of transcription samples: 83. Example excerpt: PREOPERATIVE DIAGNOSIS:,  Visually significant posterior capsule opacity, right eye.,POSTOPERATIVE DIAGNOSIS:,  Visually significant posterior capsule opacity, right eye.,OPERATIVE PROCEDURES:  ,YAG l...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Nephrology. Number of transcription samples: 81. Example excerpt: PREOPERATIVE DIAGNOSIS: , Gross hematuria.,POSTOPERATIVE DIAGNOSIS:  ,Gross hematuria.,OPERATIONS:  ,Cystopyelogram, clot evacuation, transurethral resection of the bladder tumor x2 on the dome and on...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Emergency Room Reports. Number of transcription samples: 75. Example excerpt: REASON FOR CONSULTATION:,  This is a 66-year-old patient who came to the emergency room because she was feeling dizzy and was found to be tachycardic and hypertensive.,PAST MEDICAL HISTORY: , Hyperten...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Pediatrics - Neonatal. Number of transcription samples: 70. Example excerpt: HISTORY OF PRESENT ILLNESS: , This is a 3-year-old female patient, who was admitted today with a history of gagging.  She was doing well until about 2 days ago, when she developed gagging.  No vomitin...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Medical specialty:  Pain Management. Number of transcription samples: 61. Example excerpt: OPERATION:,  Lumbar epidural steroid injection, intralaminar approach, seated position.,ANESTHESIA:,...",
+    "source": "mtsamples_split.csv",
+    "type": "specialty_detail"
+  },
+  {
+    "text": "Q: What is diabetes mellitus?\nA: Diabetes mellitus is a chronic metabolic disease characterized by elevated blood glucose levels. Type 1 is caused by autoimmune destruction of insulin-producing beta cells; Type 2 results from insulin resistance and relative insulin deficiency.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What are common symptoms of diabetes?\nA: Common symptoms include frequent urination (polyuria), excessive thirst (polydipsia), unexplained weight loss, fatigue, blurred vision, slow-healing wounds, and increased infections.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is HbA1c and why is it important?\nA: HbA1c (glycated hemoglobin) measures average blood glucose over 2-3 months. A normal HbA1c is below 5.7%, prediabetes is 5.7-6.4%, and diabetes is 6.5% or higher. It is a key metric for diabetes management.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is hospital readmission?\nA: Hospital readmission is when a patient is admitted to a hospital within a specified period (usually 30 days) after being discharged. High readmission rates may indicate suboptimal care, inadequate discharge planning, or poor patient follow-up.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What factors predict hospital readmission?\nA: Key predictors include number of prior inpatient visits, number of diagnoses, number of medications, length of stay, age, discharge disposition, and whether the patient had emergency visits.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is length of stay (LOS) in healthcare?\nA: Length of stay (LOS) is the duration in days between a patient's admission and discharge from a hospital. Longer LOS is associated with higher costs, greater infection risk, and may indicate more complex conditions.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is a chest X-ray used for?\nA: A chest X-ray is a radiological imaging test that visualizes the lungs, heart, blood vessels, airway, and bones of the chest. It is used to detect pneumonia, heart failure, lung cancer, tuberculosis, and other thoracic conditions.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What are common chest X-ray findings?\nA: Common findings include atelectasis (lung collapse), cardiomegaly (enlarged heart), pleural effusion, pneumonia/infiltration, pneumothorax, pulmonary edema, nodules/masses, and emphysema.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is atelectasis?\nA: Atelectasis is the partial or complete collapse of a lung or lung lobe. It can be caused by airway blockage, pressure on the lung, or post-surgical complications. It appears as increased opacity on chest X-ray.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is cardiomegaly?\nA: Cardiomegaly refers to an enlarged heart, identified on chest X-ray when the cardiac silhouette exceeds 50% of the thoracic width. It may indicate heart failure, valvular disease, or cardiomyopathy.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What are vital signs?\nA: Vital signs are basic physiological measurements including heart rate (pulse), blood pressure, respiratory rate, body temperature, and oxygen saturation (SpO2). They are critical indicators of a patient's health status.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is a normal heart rate?\nA: A normal resting heart rate for adults is 60-100 beats per minute. Bradycardia is below 60 bpm, and tachycardia is above 100 bpm. Athletes may have resting rates as low as 40-50 bpm.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is the HCAHPS survey?\nA: HCAHPS (Hospital Consumer Assessment of Healthcare Providers and Systems) is a standardized patient satisfaction survey covering communication with nurses/doctors, responsiveness, pain management, cleanliness, quietness, discharge information, and overall rating.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What do HCAHPS star ratings measure?\nA: HCAHPS star ratings (1-5 stars) measure patient experience across dimensions: communication, responsiveness, environment (cleanliness, quietness), care transitions, and overall hospital rating. Higher stars indicate better patient experience.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is ROC-AUC in machine learning?\nA: ROC-AUC (Receiver Operating Characteristic - Area Under the Curve) measures a classifier's ability to distinguish between classes. AUC of 1.0 means perfect classification, 0.5 means random guessing. It is threshold-independent.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is F1 score?\nA: The F1 score is the harmonic mean of precision and recall, providing a balanced measure of a model's accuracy. It ranges from 0 to 1, with 1 being perfect. It is especially useful for imbalanced datasets.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is RMSE?\nA: Root Mean Squared Error (RMSE) measures the average prediction error for regression models. It penalizes larger errors more heavily than MAE. Lower RMSE indicates better model performance.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is LSTM used for in healthcare?\nA: LSTM (Long Short-Term Memory) is a recurrent neural network used for time-series forecasting of patient vitals, predicting disease progression, early warning systems, and analyzing sequential medical data like EHR records.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is FHIR?\nA: FHIR (Fast Healthcare Interoperability Resources) is a standard for exchanging healthcare information electronically. It defines resources like Patient, Encounter, Observation, and uses REST APIs for data exchange between healthcare systems.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is XGBoost?\nA: XGBoost (Extreme Gradient Boosting) is a tree-based ensemble algorithm. It builds sequential decision trees where each new tree corrects errors of the previous ones. It is fast, handles missing values, and often achieves state-of-the-art results on tabular data.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is the difference between precision and recall?\nA: Precision measures the proportion of predicted positives that are truly positive (avoiding false positives). Recall (sensitivity) measures the proportion of actual positives that are correctly identified (avoiding false negatives).",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is pneumothorax?\nA: Pneumothorax is the presence of air in the pleural space between the lung and chest wall, causing partial or complete lung collapse. It can be spontaneous, traumatic, or tension pneumothorax (a medical emergency).",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is K-Means clustering used for in healthcare?\nA: K-Means clustering groups patients into clusters based on similar characteristics like demographics, diagnoses, and treatment patterns. It helps identify patient subgroups for targeted interventions and resource allocation.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What are association rules in healthcare?\nA: Association rule mining discovers relationships between medical conditions, medications, and procedures. For example, it might find that patients with diabetes and hypertension frequently also have kidney disease, helping with comorbidity analysis.",
+    "source": "medical_faq",
+    "type": "faq"
+  },
+  {
+    "text": "Q: What is medical text classification?\nA: Medical text classification assigns clinical notes to categories such as medical specialties (Cardiology, Orthopedics, etc.). It uses NLP techniques like TF-IDF, word embeddings, or transformers to process unstructured clinical text.",
+    "source": "medical_faq",
+    "type": "faq"
+  }
+]

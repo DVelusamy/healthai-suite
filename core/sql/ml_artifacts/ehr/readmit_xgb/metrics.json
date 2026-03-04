@@ -1,0 +1,7 @@
+{
+  "train_accuracy": 0.8908,
+  "val_accuracy": 0.8853,
+  "test_accuracy": 0.8919,
+  "test_f1": 0.0283,
+  "test_roc_auc": 0.6885
+}

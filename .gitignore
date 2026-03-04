@@ -1,0 +1,50 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / secrets
+.env
+env_var
+
+# Database
+*.db
+
+# Large data files (download separately)
+core/data/raw/imaging/nih/images*/
+core/data/raw/feedback/hcahps/HCAHPS-Hospital.csv
+
+# Large model weights / pickles (>100MB GitHub limit)
+*.pkl
+*.pt
+core/sql/ml_artifacts/imaging/nih_multilabel/weights.pt
+
+# HuggingFace model cache
+.cache/
+~/.cache/huggingface/
+
+# macOS
+.DS_Store
+
+# Archives
+*.tar
+*.gz
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code
+.claude/

@@ -1,0 +1,65 @@
+{
+  "per_class": {
+    "Atelectasis": {
+      "auc": 0.5007,
+      "f1": 0.1875
+    },
+    "Cardiomegaly": {
+      "auc": 0.5337,
+      "f1": 0.0491
+    },
+    "Consolidation": {
+      "auc": 0.5228,
+      "f1": 0.0809
+    },
+    "Edema": {
+      "auc": 0.5847,
+      "f1": 0.0452
+    },
+    "Effusion": {
+      "auc": 0.5331,
+      "f1": 0.2182
+    },
+    "Emphysema": {
+      "auc": 0.5113,
+      "f1": 0.0408
+    },
+    "Fibrosis": {
+      "auc": 0.5765,
+      "f1": 0.051
+    },
+    "Hernia": {
+      "auc": 0.5288,
+      "f1": 0.0043
+    },
+    "Infiltration": {
+      "auc": 0.545,
+      "f1": 0.3089
+    },
+    "Mass": {
+      "auc": 0.5293,
+      "f1": 0.1058
+    },
+    "No Finding": {
+      "auc": 0.5166,
+      "f1": 0.1139
+    },
+    "Nodule": {
+      "auc": 0.5118,
+      "f1": 0.1089
+    },
+    "Pleural_Thickening": {
+      "auc": 0.5026,
+      "f1": 0.0564
+    },
+    "Pneumonia": {
+      "auc": 0.5149,
+      "f1": 0.0105
+    },
+    "Pneumothorax": {
+      "auc": 0.5356,
+      "f1": 0.0929
+    }
+  },
+  "mean_auc": 0.5298
+}

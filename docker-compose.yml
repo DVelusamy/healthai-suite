@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      target: api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./core/data:/app/core/data
+      - ./core/sql/ml_artifacts:/app/core/sql/ml_artifacts
+      - db-data:/app/core/sql
+    environment:
+      - DATABASE_URL=sqlite:///core/sql/healthai.db
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+
+  streamlit:
+    build:
+      context: .
+      target: streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./core/data:/app/core/data
+      - ./core/sql/ml_artifacts:/app/core/sql/ml_artifacts
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  db-data:
